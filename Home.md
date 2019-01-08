@@ -5,13 +5,34 @@ But it is one that builds upon all that Team Galileo has learned from developing
 JNSQ reinvents the stock planets and adds several more for a net total of 25.
 
 ## System Chart
-![System Map 2D](https://i.imgur.com/GMJsDED.png)
+![System Map 2D](https://i.imgur.com/dcyaOXD.png)
 ### Celestials
 * [Sun](Sun)
 * [Moho](Moho)
 * [Eve](Eve)
   * [Gilly](Gilly)
 * [Kerbin](Kerbin)
+  * [Mun](Mun)
+  * [Minmus](Minmus)
+* [Duna](Duna)
+  * [Ike](Ike)
+* [Edna](Edna)
+  * [Dak](Dak)
+* [Dres](Dres)
+* [Jool](Jool)
+  * [Laythe](Laythe)
+  * [Vall](Vall)
+  * [Tylo](Tylo)
+  * [Bop](Bop)
+  * [Pol](Pol)
+* [Lindor](Lindor)
+  * [Krel](Krel)
+  * [Aden](Aden)
+  * [Riga](Riga)
+  * [Talos](Talos)
+* [Eeloo](Eeloo)
+  * [Celes](Celes)
+* [Hamek](Hamek)
 
 ***
 
