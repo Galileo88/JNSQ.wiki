@@ -2,10 +2,10 @@
 #### Yet another Kerbin-replacing planet mod. /s
 
 But it is one that builds upon all that Team Galileo has learned from developing GPP and GEP.
-JNSQ reinvents the stock planets and adds several more for a net total of 26.
+JNSQ reinvents the stock planets and adds several more for a net total of 30.
 
 ## System Chart
-![System Map 2D](https://i.imgur.com/IZJm4bE.png)
+![System Map 2D](https://i.imgur.com/cffsSe7.png)
 ### Celestials
 * [Sun](Sun)
 * [Moho](Moho)
@@ -34,6 +34,10 @@ JNSQ reinvents the stock planets and adds several more for a net total of 26.
   * [Celes](Celes)
   * [Tam](Tam)
 * [Hamek](Hamek)
+* [Nara](Nara)
+  * [Amos](Amos)
+  * [Enon](Enon)
+  * [Prax](Prax)
 
 ***
 
