@@ -1,3 +1,4 @@
+For reference and for use in the Team Galileo Discord server, this page lists prominent mods made by this team's members.
 :large_blue_diamond: 
 # Galileo
 ## JNSQ
