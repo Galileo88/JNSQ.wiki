@@ -96,10 +96,6 @@ The best known of Sigma's mods, this enables easy and universal scaling of plane
 [GitHub](https://github.com/Sigma88/Sigma-Replacements/releases) | [Table of Downloads](https://github.com/Sigma88/Sigma-Replacements/wiki)  
 A suite of tiny mods that enable customizing of countless things in KSP. These are best demonstrated as a bundle in GPP. The member mods include: Descriptions, Heads, MenuButtons, MenuScenes, Navball, Skybox, Suits, Textures.
 
-## Galactic Neighborhood
-[GitHub](https://github.com/Sigma88/Galactic-Neighborhood/releases)  
-A mod that enables galaxy mods. GN provides many placeholder stars in interesting combinations, and has reservations for popular planet packs, to make them appear at any of these stars or to reposition the packs' own stars to new places to accomodate all. It has been surpassed by the Interstellar Consortium, developed by Thomas P, Gregrox and pkmNiako.
-
 ## Sigma Binary
 [GitHub](https://github.com/Sigma88/Sigma-Binary/releases)  
 This famous mod makes it easy to arrange orproduce proper binary orbits in KSP. It is well known through Plock-Karen of OPM.
@@ -111,7 +107,3 @@ This mod enables the actual outside scene (as changed by any planet and sunflare
 ## Sigma LoadingScreens
 [GitHub](https://github.com/Sigma88/Sigma-LoadingScreens/releases)  
 This mod enables the setting of your own screenshots and loading texts to display while KSP is starting up. It is prominent in GPP and JNSQ.
-
-## Sigma Under Pressure
-[GitHub](https://github.com/Sigma88/Sigma-UnderPressure/releases)  
-A tiny mod that adds some parts for submarine ballast gameplay and enables kerbals to carry and manipulate ballast too so they can sink on demand and walk the ocean floor.
