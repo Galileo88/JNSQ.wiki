@@ -1,5 +1,5 @@
-For reference and for use in the Team Galileo Discord server, this page lists prominent mods made by this team's members.
-:large_blue_diamond: 
+For reference and for use in the Team Galileo Discord server, this page lists prominent mods made by this team's members.  
+:large_blue_diamond:  
 # Galileo
 ## JNSQ
 [Forum](https://forum.kerbalspaceprogram.com/index.php?/topic/184880-*/) | [GitHub](https://github.com/Galileo88/JNSQ/releases)  
@@ -41,7 +41,7 @@ This mod produces IVA sound effects for increased immersion factor. The best kno
 # JadeOfMaar
 ## OPT Legacy
 [Forum](https://forum.kerbalspaceprogram.com/index.php?/topic/173833-*/) | [GitHub](https://github.com/Moobien/OPT_Legacy/releases)  
-Parts that were retired from OPT Spaceplane Parts (Main) by the original dev, K.Yeon, and parts added by myself and other modders go here. Proper releases/updates are done for this pack. Nearly all MM configs from this pack are consolidated alongside updated configs for OPT Main within OPT Reconfig, causing this pack to have a hard dependency on Reconfig.
+Parts that were retired from OPT Spaceplane Parts (Main) by the original dev, K.Yeon, and parts added by JadeOfMaar and other modders go here. Proper releases/updates are done for this pack. Nearly all MM configs from this pack are consolidated alongside updated configs for OPT Main within OPT Reconfig, causing this pack to have a hard dependency on Reconfig.
 
 ## OPT Reconfig
 [Forum](https://forum.kerbalspaceprogram.com/index.php?/topic/173833-*/) | [GitHub](https://github.com/Moobien/OPT_Legacy/releases)  
@@ -57,16 +57,16 @@ A small pack of Mk2 and Mk3 parts that adapt to the current life support mod and
 
 ## Thor Tech
 [Forum](https://forum.kerbalspaceprogram.com/index.php?/topic/168326-*/) | [GitHub](https://github.com/JadeOfMaar/ThorTech/releases)  
-This mod adds a variety of electric engines (some old-chool, some sci-fi) | , parts for inline power generation and storage, and all-new options for thermal control. It's geared for survivability and smooth operation in atmospheres without oxygen and atmospheres with intense pressures.
+This mod adds a variety of electric engines (some old-chool, some sci-fi), parts for inline power generation and storage, and all-new options for thermal control. It's geared for survivability and smooth operation in atmospheres without oxygen and atmospheres with intense pressures.
 
 ## SABR3 Sterling
 [Forum](https://forum.kerbalspaceprogram.com/index.php?/topic/176235-*/) | [GitHub](https://github.com/JadeOfMaar/SABR3/releases)  
 A very WIP mod which fully brings the Skylon SABRE engine and a form of the descendant concept SCIMITAR airliner engine to KSP. Its intercoolers exploit IntakeAir in a very similar way to the Skylon intercooler, and this mod is overall compatible with Nertea's Cryogenic Engines.
 
 ## SunflaresOfMaar
-[Forum](https://forum.kerbalspaceprogram.com/index.php?/topic/162775-*/)
+[Forum](https://forum.kerbalspaceprogram.com/index.php?/topic/162775-*/) | 
 Downloads: [Stock system](https://spacedock.info/mod/1460/Sunflares%20Of%20Maar:%20Stock%20Pack) | [SSRSS](https://spacedock.info/mod/1512/Sunflares%20Of%20Maar:%20SSRSS%20Pack) | [GPP](https://github.com/JadeOfMaar/sandbox/releases/tag/som.1.2)  
-A variety pack of scatterer sunflares. 5 families are available for yellow through red stars. Specifically, these are available for: .
+A variety pack of scatterer sunflares. 5 families are available for yellow through red stars for planetary configurations linked above.
 
 :large_blue_diamond: 
 # OhioBob
@@ -94,15 +94,15 @@ The best known of Sigma's mods, this enables easy and universal scaling of plane
 
 ## Sigma Replacements
 [GitHub](https://github.com/Sigma88/Sigma-Replacements/releases) | [Table of Downloads](https://github.com/Sigma88/Sigma-Replacements/wiki)  
-A suite of tiny mods that enable customizing of countless things in KSP. These are best demonstrated as a bundle in GPP. The member mods include: Descriptions, Heads, MenuButtons, MenuScenes, Navball, Skybox, Suits, Textures.
+A suite of tiny mods that enable customizing of countless things in KSP. These are best demonstrated as a bundle in GPP. The member mods include: Descriptions, Heads, MenuButtons, MenuScenes, Navigation, Skybox, Suits, Textures.
 
 ## Sigma Binary
 [GitHub](https://github.com/Sigma88/Sigma-Binary/releases)  
-This famous mod makes it easy to arrange orproduce proper binary orbits in KSP. It is well known through Plock-Karen of OPM.
+This famous mod makes it easy to arrange or produce proper binary orbits in KSP. It is well known through Plock-Karen of OPM.
 
 ## Sigma Editor View
 [GitHub](https://github.com/Sigma88/Sigma-EditorView/releases)  
-This mod enables the actual outside scene (as changed by any planet and sunflare mods installed, to render around the VAB and SPH scenes. Time is still frozen, of course. It possesses a day/night toggle like the LightsOut mod.
+This mod enables the actual outside scene (whether unchanged or as changed by any planet mods, sunflare mods and KK packs installed) to render around the VAB and SPH scenes. Time is still frozen while inside the editors, of course. It possesses a day/night toggle like the LightsOut mod.
 
 ## Sigma LoadingScreens
 [GitHub](https://github.com/Sigma88/Sigma-LoadingScreens/releases)  
