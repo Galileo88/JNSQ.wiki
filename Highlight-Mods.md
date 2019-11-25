@@ -19,6 +19,7 @@ This is not a full "recommendation" of mods to use with JNSQ. Virtually all of t
 
 ## Other Popular Utilities
 * **Atmospheric Autopilot** has a bit of a learning curve but is better than SAS for handling aircraft and is great for aircraft that fly long flights.
+* **Kerbal Attachment System + Kerbal Inventory System** work best when together. KIS allows individual (or a group of) EVA kerbals to lift, attach, detach parts and tools, and store them in any/many compatible containers; and provides a wide array of motorized and hose-like parts to connect vessels together and perform tractor operations (see included magnets and harpoons). KIS is mutually exclusive with the DLC inventory system.
 * **MechJeb** is the Swiss Army knife of autopilot. It can do everything except protect the other crew's snacks rations from the flesh Jeb, and it's known to waste your RCS fuel.
 
 ## Recommended Parts
@@ -37,6 +38,7 @@ This is not a full "recommendation" of mods to use with JNSQ. Virtually all of t
 * **OPT Legacy** for more OPT parts. Not required but exists and provides more options for plane bodies, and for engines and power generation.
 * **Tantares** for the best of Russian rockets.
 * **Tundra Exploration** for the best of SpaceX.
+* **Universal Storage 2** provides a wedge and rack system which is truly universal. Between its modularity and feature richness, its play-ability virtually knows no limit, and there are wonderful animations at every turn. Many of its parts may not appear unless a life support mod (namely TAC) is installed.
 * **Wild Blue Industries:**
   * **Pathfinder** for bases that you can assemble/disassemble, inflate/deflate, and reconfigure for nearly all your needs.
   * **Buffalo** rover. As modular as Pathfinder but you don't inflate rover parts...except the crew tube and that one chassis section.
