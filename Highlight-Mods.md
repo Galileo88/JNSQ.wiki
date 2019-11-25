@@ -3,11 +3,12 @@ This is not a full "recommendation" of mods to use with JNSQ. Virtually all of t
 
 ## Utilities (Recommended)
 * **Antenna Helper** adequately and easily shows the power and ranges of combined antenna in VAB, flight and the Tracking Station.
+* **Better SRBs** makes all SRBs better. It gives them all much needed gimbal and a thrust curve. As it should be.
 * **Community Resource Pack** because JNSQ and the various highly featured rocket mods urge you to do things with more and better resources than just Ore and just LFO.
 * **FinalFrontier** for your kerbals to get ribbons/medals when they meet milestones.
 * **Kerbal Alarm Clock** allows for timing and running multiple missions in one playthrough. This is one of those mods that KSP is virtually unplayable without.
 * **Kerbal Engineer Redux**... Obviously.
-* **Kerbal Konstructs + Omega's Stockalike Structures** for more space centers. MH not required.
+* **Kerbal Konstructs + Omega's Stockalike Structures** enable JNSQ's 14 extra facilities to appear. Some of these are space centers; Most of these are airports; Two of these replace and surpass the ones provided by the Making History DLC and do not require the DLC in order to appear; All of these provide for new things for your space program to take advantage of.
 * **Rational Resources** bundled with JNSQ, is the core of the ISRU challenge experience. It also makes resources readily available for life support mods.
 * **ResearchBodies** enables/forces you to progressively discover and unlock worlds before being able to simply view them in the Tracking Station or Map View.
 * **Strategia** for an enhanced career experience.
@@ -23,12 +24,12 @@ This is not a full "recommendation" of mods to use with JNSQ. Virtually all of t
 * **MechJeb** is the Swiss Army knife of autopilot. It can do everything except protect the other crew's snacks rations from the flesh Jeb, and it's known to waste your RCS fuel.
 
 ## Recommended Parts
-* **Better SRBs** makes all SRBs better. It gives them all much needed gimbal and a thrust curve. As it should be.
 * **Eve Optimized Engines** provides clones of some stock engines, tuned explicitly for Eve Ascent Vehicles and ascent vehicles in general where any planet's sea level atmosphere pressure is 10. (Stock Eve measures 5atm.)
 * **JX2 Antenna** so when you need to spam stock RA-100s, spam no more.
 * **Restock + RestockPlus** are to the stock parts as JNSQ is to the stock planets.
 
 ## Other Popular Parts
+* **Airplane Plus** is the premier commercial airline plane parts mod. For players who love planes but may never plan to leave Kerbin.
 * **Bluedog Design Bureau** for the best (and nearly all) of American rockets.
 * **Extraplanetary Launchpads or Global Construction** enables your off-world bases or stations to use crew, consume resources and spawn craft.
 * **Kerbal Planetary Base Systems** for an amazing stockalike base parts collection.
@@ -39,6 +40,7 @@ This is not a full "recommendation" of mods to use with JNSQ. Virtually all of t
 * **Tantares** for the best of Russian rockets.
 * **Tundra Exploration** for the best of SpaceX.
 * **Universal Storage 2** provides a wedge and rack system which is truly universal. Between its modularity and feature richness, its play-ability virtually knows no limit, and there are wonderful animations at every turn. Many of its parts may not appear unless a life support mod (namely TAC) is installed.
+#### @ Angel125 
 * **Wild Blue Industries:**
   * **Pathfinder** for bases that you can assemble/disassemble, inflate/deflate, and reconfigure for nearly all your needs.
   * **Buffalo** rover. As modular as Pathfinder but you don't inflate rover parts...except the crew tube and that one chassis section.
@@ -53,6 +55,7 @@ This is not a full "recommendation" of mods to use with JNSQ. Virtually all of t
 * **DMagic Orbital Science (DMOS)** provides an expansive array of animating science parts to stuff into probes and landers.
 #### @ Nertea
 * **Near Future:**
+  * **Aeronautics** is an expansive pack of intakes and engines for spaceplanes and other aircraft for atmospheres with and without Oxygen. It includes a form of that "nuclear RAPIER" or "nuclear aerospike" that several players ask for.
   * **Construction** if you like trusses and girders.
   * **Electric + Solar** for power source options.
   * **Launch Vehicles** for Restockalike heavy lifters.
@@ -69,4 +72,4 @@ This is not a full "recommendation" of mods to use with JNSQ. Virtually all of t
   * ⚠️ Do not install any of these or any other ones not listed because JNSQ changes the stock planets enough that they will no longer fit in any way, and because JNSQ carries its own cloud pack.
   * **Ad-Astra** made by @ Gth is an exception to this rule. It is designed to add onto JNSQ's built-in setup.
 * **Planetshine** produces the effect of celestial bodies to cast/reflect light with their average surface color onto low orbiting vessels.
-* **scatterer** enables the atmo haze and glow effects, custom sunflares and realistic looking oceans.
+* **scatterer** enables the atmospheric haze and glow effects, custom sunflares and realistic looking oceans.
