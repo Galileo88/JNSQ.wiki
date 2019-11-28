@@ -35,6 +35,7 @@ This is not a full "recommendation" of mods to use with JNSQ. Virtually all of t
 * **Kerbal Planetary Base Systems** for an amazing stockalike base parts collection.
   * **Feline Utility Rover** is a feature rich, modular rover system from the maker of KPBS. 
 * **Mk2 + Mk3 Stockalike Expansion** for stockalike plane parts you didn't know you needed!
+* **Modular Launch Pads** is the single huge mod that meets all your custom launch pad/stand needs.
 * **OPT Spaceplane + OPT Reconfig** for futuristic yet stockalike extra large plane parts.
 * **OPT Legacy** for more OPT parts. Not required but exists and provides more options for plane bodies, and for engines and power generation.
 * **Tantares** for the best of Russian rockets.
