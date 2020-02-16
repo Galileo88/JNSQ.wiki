@@ -19,7 +19,7 @@
 | **Mean density** | 23,890 kg/m^3 | **Orbit inclination** | 2.1° |
 | **Surface gravity** | 1.4 g ASL | **Orbit eccentricity** | 0.01 |
 | **Escape velocity** | 7,503 m/s | **Longitude of ascending node** | 15° |
-| **Bond albedo* | 0.45 | **Argument of periapsis** | 45° |
+| **Bond Albedo** | 0.45 | **Argument of periapsis** | 45° |
 | **Solar irradiance*** | 2,602 W/m^2 | **Sidereal orbit period** | 224.39 days |
 | **Black-body temperature** | 282 K | **Synodic period** | 582.46 days|
 | **Natural satellites** | Gilly | **Mean orbital velocity** | 17,586 m/s |
