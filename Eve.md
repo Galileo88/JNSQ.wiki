@@ -3,6 +3,11 @@
 ## Description
 > Eve is an exceptionally purple planet, presumably possessing just enough of a rare substance to tint its oceans and horizons, like how one drop of any additive can remarkably change the flavor of a mug of juice. Fortunately, nobody has made the claim...yet, that Eve is full of grape juice. 
 
+## Trivia
+Eve is a monster of a planet in the original stock system; its oceans are purported to consist of propellant, and it is known to possess several ocean biomes. Nearly all of JNSQ Eve's ocean biomes (12, out of the current grand total of 20) were named in honor of mod makers or their mods which use mythical monsters in their names. The selection largely consists of the Godzilla mythos' many kaijuu, used by the rocket families in Damonvv's [Tundra Exploration](https://forum.kerbalspaceprogram.com/index.php?/topic/166915-*/). 
+
+JNSQ Eve is more challenging than GPP's Tellumo.
+
 # RR
 **Rational Resources Classification:**
 | Ocean | Surface | Atmosphere | Exosphere |
