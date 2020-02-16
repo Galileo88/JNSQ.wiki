@@ -14,7 +14,8 @@ JNSQ Eve is more challenging than GPP's Tellumo.
 | --- | --- | --- | --- |
 | Kerosene | Custom | Custom | None |
 
-# PDF
+# Specs
+**From the PDF included in the download:**
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
 | **Classification** | Planet, Terestrial | **Semi-major Axis** | 27,131,000 km |
