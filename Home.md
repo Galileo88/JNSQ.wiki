@@ -5,7 +5,7 @@ But it is one that builds upon all that Team Galileo has learned from developing
 JNSQ reinvents the stock planets and adds several more for a net total of 30.
 
 ## System Chart
-![System Map 2D](https://i.imgur.com/jLgZT9L.png)
+![System Map 2D](https://i.imgur.com/4zFPiqq.png)
 ### Celestials
 * [Sun](Sun)
 * [Moho](Moho)
@@ -28,6 +28,7 @@ JNSQ reinvents the stock planets and adds several more for a net total of 30.
 * [Lindor](Lindor)
   * [Krel](Krel)
   * [Aden](Aden)
+  * [Huygen](Huygen)
   * [Riga](Riga)
   * [Talos](Talos)
 * [Eeloo](Eeloo)
