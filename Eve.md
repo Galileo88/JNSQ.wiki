@@ -35,7 +35,7 @@ JNSQ Eve is more challenging than GPP's Tellumo.
 
 | Atmosphere | |
 | --- | --- |
-| **Overall height** | 60,000 m |
+| **Overall height** | 60 km |
 | **Pressure** | 10 atm sea level, 1 atm @ 10.6 km |
 | **Mean temperature** | 410 K sea level |
 | **Mean molecular weight** | 40.8 g/mol |
