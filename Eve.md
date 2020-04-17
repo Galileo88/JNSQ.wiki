@@ -14,7 +14,7 @@ JNSQ Eve is more challenging than GPP's Tellumo.
 | --- | --- | --- | --- |
 | Kerosene* | Custom | Default* | None |
 
-*Default (CO2/N2) atmosphere template contains an exosphere template.
+*Default (CO2/N2) atmosphere template contains an exosphere template.  
 *Kerosene ocean requires optional patch: **RR_EveLiquidFuelOcean.cfg**
 
 # Specs
