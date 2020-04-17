@@ -28,7 +28,7 @@ JNSQ Eve is more challenging than GPP's Tellumo.
 | **Bond Albedo** | 0.45 | **Sidereal orbit period** | 224.39 days |
 | **Solar irradiance** | 2,602 W/m^2 | **Synodic period** | 582.46 days |
 | **Black-body temperature** | 282 K | **Mean orbital velocity** | 17,586 m/s |
-| **Natural satellites** | Gilly | **Sidereal rotation period** | 22.5 hours |
+| **Natural satellites** | [Gilly](Gilly) | **Sidereal rotation period** | 22.5 hours |
 | | | **Solar day** | 22.690 hours | | |
 | | | **Synchronous orbit altitude** | 19,195 km |
 | | | **Sphere of influence** | 233,567 km |
