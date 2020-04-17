@@ -18,8 +18,8 @@ Moho's shares the following with the real planet Mercury: Orbital period, Rotati
 | --- | --- | --- | --- |
 | **Classification** | Planet, Terestrial | **Semi-major Axis** | 14,522,400 km |
 | **Radius** | 650 km sea level, 652.3 km mean | **Perihelion** | 11,617,920 km |
-| **Mass** | 8.64500×10^23 kg | **Aphelion**| 17,426,880 km | 
-| **Gravitational Parameter** | 1.2015×1013 m^3/s^2 | **Orbit eccentricity** | 0.2 |
+| **Mass** | 1.8003×10^22 kg | **Aphelion**| 17,426,880 km | 
+| **Gravitational Parameter** | 1.2015×10^12 m^3/s^2 | **Orbit eccentricity** | 0.2 |
 | **Mean density** | 15,480 kg/m^3 | **Orbit inclination** | 7.0° |
 | **Surface gravity** | 0.29 g ASL | **Longitude of ascending node** | 70° |
 | **Escape velocity** | 1,923 m/s | **Argument of periapsis** | 15°  |
