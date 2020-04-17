@@ -12,7 +12,10 @@ JNSQ Eve is more challenging than GPP's Tellumo.
 **Rational Resources Classification:**
 | Ocean | Surface | Atmosphere | Exosphere |
 | --- | --- | --- | --- |
-| Kerosene | Custom | Custom | None |
+| Kerosene* | Custom | Default* | None |
+
+*Default (CO2/N2) atmosphere template contains an exosphere template.
+*Kerosene ocean requires optional patch: **RR_EveLiquidFuelOcean.cfg**
 
 # Specs
 **From the PDF included in the download:**
