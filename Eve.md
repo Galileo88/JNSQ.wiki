@@ -23,14 +23,13 @@ JNSQ Eve is more challenging than GPP's Tellumo.
 | **Mass** | 8.64500×10^23 kg | **Aphelion**| 27,402,310 km | 
 | **Gravitational Parameter** | 5.76974×1013 m^3/s^2 | **Orbit eccentricity** | 0.01 |
 | **Mean density** | 23,890 kg/m^3 | **Orbit inclination** | 2.1° |
-| **Surface gravity** | 1.4 g ASL | **Orbit eccentricity** | 0.01 |
-| **Escape velocity** | 7,503 m/s | **Longitude of ascending node** | 15° |
-| **Bond Albedo** | 0.45 | **Argument of periapsis** | 45° |
-| **Solar irradiance*** | 2,602 W/m^2 | **Sidereal orbit period** | 224.39 days |
-| **Black-body temperature** | 282 K | **Synodic period** | 582.46 days|
-| **Natural satellites** | Gilly | **Mean orbital velocity** | 17,586 m/s |
-| | | **Sidereal rotation period** | 22.5 hours |
-| | | **Solar day** | 22.690 hours** | | |
+| **Surface gravity** | 1.4 g ASL | **Longitude of ascending node** | 15° |
+| **Escape velocity** | 7,503 m/s | **Argument of periapsis** | 45° |
+| **Bond Albedo** | 0.45 | **Sidereal orbit period** | 224.39 days |
+| **Solar irradiance*** | 2,602 W/m^2 | **Synodic period** | 582.46 days |
+| **Black-body temperature** | 282 K | **Mean orbital velocity** | 17,586 m/s |
+| **Natural satellites** | Gilly | **Sidereal rotation period** | 22.5 hours |
+| | | **Solar day** | 22.690 hours | | |
 | | | **Synchronous orbit altitude** | 19,195 km |
 | | | **Sphere of influence** | 233,567 km |
 
