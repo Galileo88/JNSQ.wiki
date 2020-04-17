@@ -13,7 +13,7 @@ JNSQ reinvents the stock planets and adds several more for a net total of 30.
   * [Gilly](Gilly)
 * [Kerbin](Kerbin)
   * [Mun](Mun)
-* [Minmus](Minmus)
+  * [Minmus](Minmus)
 * [Duna](Duna)
   * [Ike](Ike)
 * [Edna](Edna)
