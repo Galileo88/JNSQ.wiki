@@ -10,6 +10,7 @@ JNSQ Eve is more challenging than GPP's Tellumo.
 
 # RR
 **Rational Resources Classification:**
+
 | Ocean | Surface | Atmosphere | Exosphere |
 | --- | --- | --- | --- |
 | Kerosene* | Custom | Default* | None |
@@ -19,6 +20,7 @@ JNSQ Eve is more challenging than GPP's Tellumo.
 
 # Specs
 **From the PDF included in the download:**
+
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
 | **Classification** | Planet, Terestrial | **Semi-major Axis** | 27,131,000 km |
@@ -32,7 +34,7 @@ JNSQ Eve is more challenging than GPP's Tellumo.
 | **Solar irradiance** | 2,602 W/m^2 | **Synodic period** | 582.46 days |
 | **Black-body temperature** | 282 K | **Mean orbital velocity** | 17,586 m/s |
 | **Natural satellites** | [Gilly](Gilly) | **Sidereal rotation period** | 22.5 hours |
-| | | **Solar day** | 22.690 hours | | |
+| | | **Solar day** | 22.690 hours |
 | | | **Synchronous orbit altitude** | 19,195 km |
 | | | **Sphere of influence** | 233,567 km |
 
