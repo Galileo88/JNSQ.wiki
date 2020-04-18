@@ -8,12 +8,14 @@ Moho's shares the following with the real planet Mercury: Orbital period, Rotati
 
 # RR
 **Rational Resources Classification:**
+
 | Ocean | Surface | Atmosphere | Exosphere |
 | --- | --- | --- | --- |
 | None | Rock-Metal | None | Rock |
 
 # Specs
 **From the PDF included in the download:**
+
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
 | **Classification** | Planet, Terestrial | **Semi-major Axis** | 14,522,400 km |
@@ -27,6 +29,6 @@ Moho's shares the following with the real planet Mercury: Orbital period, Rotati
 | **Solar irradiance*** | 9,081 W/m^2 | **Synodic period** | 115.74 days |
 | **Black-body temperature** | 436 K | **Mean orbital velocity** | 24,037 m/s |
 | **Natural satellites** | None | **Sidereal rotation period** | 58.582 days |
-| | | **Solar day** | 175.75 days | | |
+| | | **Solar day** | 175.75 days |
 | | | **Synchronous orbit altitude** | N/A |
 | | | **Sphere of influence** | 26,572 km |
