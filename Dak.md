@@ -8,12 +8,14 @@ It is visibly impossible to discern the exact point of the north or south pole d
 
 # RR
 **Rational Resources Classification:**
+
 | Ocean | Surface | Atmosphere | Exosphere |
 | --- | --- | --- | --- |
 | None | Rock-Ice | None | None |
 
 # Specs
 **From the PDF included in the download:**
+
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
 | **Classification** | Moon ([Edna](Edna)) | **Semi-major Axis** | 4,770 km |
