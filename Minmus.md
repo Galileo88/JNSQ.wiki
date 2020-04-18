@@ -8,12 +8,14 @@ Like a spotted dog, Minmus contains a number of biomes (in the green) and a numb
 
 # RR
 **Rational Resources Classification:**
+
 | Ocean | Surface | Atmosphere | Exosphere |
 | --- | --- | --- | --- |
 | None | Custom | None | None |
 
 # Specs
 **From the PDF included in the download:**
+
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
 | **Classification** | Moon ([Kerbin](Kerbin)) | **Semi-major Axis** | 146,970 km |
@@ -27,6 +29,6 @@ Like a spotted dog, Minmus contains a number of biomes (in the green) and a numb
 | **Solar irradiance** | 1,360 W/m^2 | **Synodic period** | 60.259 days |
 | **Black-body temperature** | 263 K | **Mean orbital velocity** | 413 m/s |
 | | | **Sidereal rotation period** | 9 hours |
-| | | **Solar day** | 9.0185 hours | | |
+| | | **Solar day** | 9.0185 hours |
 | | | **Synchronous orbit altitude** | 534 km |
 | | | **Sphere of influence** | 7,028 km |
