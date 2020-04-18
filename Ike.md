@@ -8,12 +8,14 @@ Ike's size and gravity just are just above that of JNSQ Minmus, and is twice the
 
 # RR
 **Rational Resources Classification:**
+
 | Ocean | Surface | Atmosphere | Exosphere |
 | --- | --- | --- | --- |
 | None | Rock-Ice | None | ExoRock |
 
 # Specs
 **From the PDF included in the download:**
+
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
 | **Classification** | Moon ([Duna](Duna)) | **Semi-major Axis** | 36,680 km |
@@ -27,6 +29,6 @@ Ike's size and gravity just are just above that of JNSQ Minmus, and is twice the
 | **Solar irradiance** | 586 W/m^2 | **Synodic period** | 22.584 days |
 | **Black-body temperature** | 206 K | **Mean orbital velocity** | 241 m/s |
 | | | **Sidereal rotation period** | 22.118 days |
-| | | **Solar day** | 22.854 days | | |
+| | | **Solar day** | 22.854 days |
 | | | **Synchronous orbit altitude** | N/A |
 | | | **Sphere of influence** | 6,286 km |
