@@ -8,6 +8,7 @@ Duna is one of the biggest examples of why you should forget what you know about
 
 # RR
 **Rational Resources Classification:**
+
 | Ocean | Surface | Atmosphere | Exosphere |
 | --- | --- | --- | --- |
 | None | Custom | Default* | None |
@@ -16,6 +17,7 @@ Duna is one of the biggest examples of why you should forget what you know about
 
 # Specs
 **From the PDF included in the download:**
+
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
 | **Classification** | Planet, Terestrial | **Semi-major Axis** | 57,189,100 km |
