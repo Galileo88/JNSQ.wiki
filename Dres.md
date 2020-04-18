@@ -8,12 +8,14 @@
 
 # RR
 **Rational Resources Classification:**
+
 | Ocean | Surface | Atmosphere | Exosphere |
 | --- | --- | --- | --- |
 | None | Rock-Ice | None | ExoRock |
 
 # Specs
 **From the PDF included in the download:**
+
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
 | **Classification** | Dwarf planet | **Semi-major Axis** | 112,687,000 km |
