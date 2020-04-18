@@ -18,7 +18,7 @@
 | --- | --- | --- | --- |
 | **Classification** | Moon ([Kerbin](Kerbin)) | **Semi-major Axis** | 90,960 km |
 | **Radius** | 400 km sea level, 401.1 km mean | **Periapsis** | 90,505 km |
-| **Mass** |   3.40892×10^21 kg | **Apoapsis**| 91,415 km | 
+| **Mass** | 3.40892×10^21 kg | **Apoapsis**| 91,415 km | 
 | **Gravitational Parameter** |   2.27514×10^11 m^3/s^2 | **Orbit eccentricity** | 0.005 |
 | **Mean density** | 12,610 kg/m^3 | **Orbit inclination** | 0.5° |
 | **Surface gravity** | 0.145 g ASL | **Longitude of ascending node** | 45° |
