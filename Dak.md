@@ -29,6 +29,6 @@ It is visibly impossible to discern the exact point of the north or south pole d
 | **Solar irradiance** | 216 W/m^2 | **Synodic period** | 6.6095 days |
 | **Black-body temperature** | 171 K | **Mean orbital velocity** | 105 m/s |
 | | | **Sidereal rotation period** | 6.5795 days |
-| | | **Solar day** | 6.6095 days | | |
+| | | **Solar day** | 6.6095 days |
 | | | **Synchronous orbit altitude** | N/A |
 | | | **Sphere of influence** | 244 km |
