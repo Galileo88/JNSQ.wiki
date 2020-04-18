@@ -8,12 +8,14 @@ Edna has the slightest more gravity than Minmus but spins incredibly fast, earni
 
 # RR
 **Rational Resources Classification:**
+
 | Ocean | Surface | Atmosphere | Exosphere |
 | --- | --- | --- | --- |
 | None | Rock-Ice | None | ExoRock |
 
 # Specs
 **From the PDF included in the download:**
+
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
 | **Classification** | Dwarf planet | **Semi-major Axis** | 94,080,400 km |
@@ -27,6 +29,6 @@ Edna has the slightest more gravity than Minmus but spins incredibly fast, earni
 | **Solar irradiance** | 216 W/m^2 | **Synodic period** | 487.91 days |
 | **Black-body temperature** | 169 K | **Mean orbital velocity** | 9,444 m/s |
 | **Natural satellites** | [Dak](Dak) | **Sidereal rotation period** | 3 hours |
-| | | **Solar day** | 3.0005 hours | | |
+| | | **Solar day** | 3.0005 hours |
 | | | **Synchronous orbit altitude** | 279 km |
 | | | **Sphere of influence** | 49,409 km |
