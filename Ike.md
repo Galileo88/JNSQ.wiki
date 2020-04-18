@@ -4,7 +4,7 @@
 > A pale sphere looms over the seeming desolate red planet, much like the one that has always been near to kerbal-kind and possibly serving all of the exact same purposes. Why, asks the Mun-gazers, is Ike so alike?
 
 ## Trivia
-?
+Ike's size and gravity just are just above that of JNSQ Minmus, and is twice the size and half the gravity of its stock version. Supposedly, the Mohole exists here as it has been observed and published on Youtube. Oh well... "It's a feature, not a bug!"
 
 # RR
 **Rational Resources Classification:**
