@@ -8,6 +8,7 @@ Kerbin possesses "7 seas" permissive to circumnavigation challenges. It also car
 
 # RR
 **Rational Resources Classification:**
+
 | Ocean | Surface | Atmosphere | Exosphere |
 | --- | --- | --- | --- |
 | Terra | Terra | Terra* | None |
@@ -16,6 +17,7 @@ Kerbin possesses "7 seas" permissive to circumnavigation challenges. It also car
 
 # Specs
 **From the PDF included in the download:**
+
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
 | **Classification** | Planet, Terestrial | **Semi-major Axis** | 37,525,648 km (1 AU) |
