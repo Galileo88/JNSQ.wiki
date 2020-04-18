@@ -8,12 +8,14 @@ The Mun is the first of many worlds possessing 5 variants of crater biomes, some
 
 # RR
 **Rational Resources Classification:**
+
 | Ocean | Surface | Atmosphere | Exosphere |
 | --- | --- | --- | --- |
 | None | Custom | None | None |
 
 # Specs
 **From the PDF included in the download:**
+
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
 | **Classification** | Moon ([Kerbin](Kerbin)) | **Semi-major Axis** | 90,960 km |
@@ -27,6 +29,6 @@ The Mun is the first of many worlds possessing 5 variants of crater biomes, some
 | **Solar irradiance** | 1,360 W/m^2 | **Synodic period** | 27.048 days |
 | **Black-body temperature** | 263 K | **Mean orbital velocity** | 525 m/s |
 | | | **Sidereal rotation period** | 25.182 days |
-| | | **Solar day** | 27.048 days | | |
+| | | **Solar day** | 27.048 days |
 | | | **Synchronous orbit altitude** | N/A |
 | | | **Sphere of influence** | 13,860 km |
