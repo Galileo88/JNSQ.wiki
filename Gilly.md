@@ -8,12 +8,14 @@ Gilly remains as easy as ever, if you discount its greater size and lessened Ore
 
 # RR
 **Rational Resources Classification:**
+
 | Ocean | Surface | Atmosphere | Exosphere |
 | --- | --- | --- | --- |
 | None | Rock-Metal | None | None |
 
 # Specs
 **From the PDF included in the download:**
+
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
 | **Classification** | Moon ([Eve](Eve)) | **Semi-major Axis** | 86,920 km |
@@ -27,6 +29,6 @@ Gilly remains as easy as ever, if you discount its greater size and lessened Ore
 | **Solar irradiance** | 2,602 W/m^2 | **Synodic period** | 16.669 days |
 | **Black-body temperature** | 305 K | **Mean orbital velocity** | 815 m/s |
 | | | **Sidereal rotation period** | 15.517 days |
-| | | **Solar day** | 16.669 days | | |
+| | | **Solar day** | 16.669 days |
 | | | **Synchronous orbit altitude** | N/A |
 | | | **Sphere of influence** | 366 km |
