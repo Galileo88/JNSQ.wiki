@@ -31,7 +31,7 @@ Duna is one of the biggest examples of why you should forget what you know about
 | **Solar irradiance** | 586 W/m^2 | **Synodic period** | 779.12 days |
 | **Black-body temperature** | 210 K | **Mean orbital velocity** | 12,113 m/s |
 | **Natural satellites** | [Ike](Ike) | **Sidereal rotation period** | 14 hours |
-| | | **Solar day** | 14.024 hours | | |
+| | | **Solar day** | 14.024 hours |
 | | | **Synchronous orbit altitude** | 4,359 km |
 | | | **Sphere of influence** | 131,664 km |
 
