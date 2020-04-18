@@ -4,7 +4,7 @@
 > Some potatoes are small. Some potatoes are tall. Dak is a potato with a siren's call.
 
 ## Trivia
-?
+It is visibly impossible to discern the exact point of the north or south pole due to how small the body is and the absolute lack of evidence of polar pinching. At first the rhyme in its description was believed to be purely random and just an old kerb's tale. But then some young kerbs found that call for themselves while looking up a grand slope and seeing the Sun shining brightly above, and lighting that slope. Fortunately, kerbal visor technology did well to protect the viewer's eyeballs against spontaneously baking themselves.
 
 # RR
 **Rational Resources Classification:**
