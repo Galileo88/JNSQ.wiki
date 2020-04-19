@@ -16,6 +16,7 @@ Several logical problems exist in the stock system as an effect of setting the f
 🔹 Available pages
 * [Asteroids](Asteroids)
 * [Resources](Resources)
+* [Sun](Sun)
 * [Moho](Moho)
 * [Eve](Eve)
   * [Gilly](Gilly)
@@ -27,15 +28,15 @@ Several logical problems exist in the stock system as an effect of setting the f
 * [Edna](Edna)
   * [Dak](Dak)
 * [Dres](Dres)
-
-🔸 Not yet available
-* [Sun](Sun)
 * [Jool](Jool)
   * [Laythe](Laythe)
   * [Vall](Vall)
   * [Tylo](Tylo)
   * [Bop](Bop)
   * [Pol](Pol)
+
+🔸 Not yet available
+
 * [Lindor](Lindor)
   * [Krel](Krel)
   * [Aden](Aden)
