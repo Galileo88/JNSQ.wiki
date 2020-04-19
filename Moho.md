@@ -26,7 +26,7 @@ Moho's shares the following with the real planet Mercury: Orbital period, Rotati
 | **Surface gravity** | 0.29 g ASL | **Longitude of ascending node** | 70° |
 | **Escape velocity** | 1,923 m/s | **Argument of periapsis** | 15°  |
 | **Bond Albedo** | 0.1 | **Sidereal orbit period** | 87.874 days |
-| **Solar irradiance*** | 9,081 W/m^2 | **Synodic period** | 115.74 days |
+| **Solar irradiance** | 9,081 W/m^2 | **Synodic period** | 115.74 days |
 | **Black-body temperature** | 436 K | **Mean orbital velocity** | 24,037 m/s |
 | **Natural satellites** | None | **Sidereal rotation period** | 58.582 days |
 | | | **Solar day** | 175.75 days |
