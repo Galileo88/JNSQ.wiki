@@ -1,4 +1,4 @@
-JNSQ is just one of a few planet packs which employ the effect of making asteroids larger and denser (yielding more Ore and consequently making them far harder to move). They are configured to be up to 8x larger and 3.3x more dense than stock. Just like in real life we're not expected to be able to move an asteroid with the limited technology we have. 
+JNSQ is just one of a few planet packs that employ the effect of making asteroids larger and denser (yielding more Ore and consequently making them far harder to move). They are configured to be up to 8x larger and 3.3x more dense than stock. Just like in real life we're not expected to be able to move an asteroid with the limited technology we have. 
 
 The real reason that JNSQ makes them bigger is to make them more attractive as long-lasting, permanent outposts, and to make way for any attempt at using one to make an extremely large, traveling base, though such things will require fantasy sci-fi propulsion technology.
 
