@@ -5,7 +5,7 @@ The real reason that JNSQ makes them bigger is to make them more attractive as l
 Mk3 ship for scale --> stock E class asteroid --> JNSQ E class asteroid.
 ![Mk3 ship for scale](https://i.imgur.com/0qxfINW.png)
 
-Their resource compositions are not altered in any by JNSQ, but they are reordered to form into the following belts:
+Their resource compositions are not altered in any way by JNSQ, but they are reordered to form into the following belts:
 * The inner/main belt which encompasses the orbits of [Edna](Edna) and [Dres](Dres) and contains the Kerbin flyby asteroids.
 * Jool Outer Moons.
 * Lindor Outer Moons.
