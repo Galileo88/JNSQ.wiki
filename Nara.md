@@ -1,0 +1,44 @@
+![Nara](https://i.imgur.com/epl1KJ8.png)
+
+## Description
+> In classical astronomy, when close attention was paid to what would be known as Kuiper Kerman's Belt, it became apparent that there were many odd orbits, that something was stirring the ice asteroids like the LOX in a tank but having the opposite effect. The Kerbal Astronomical Society eventually realized that there was something out there with enough gravity to rival Jool and Lindor, and disturb the minor worlds beyond their reach. As Nara crept into observable ranges, it seemed like just another KB member, but the lack of apparent velocity was on a magnitude of its own, revealing its potential to be gigantic.
+
+## Trivia
+?
+
+# RR
+**Rational Resources Classification:**
+
+| Ocean | Surface | Atmosphere | Exosphere |
+| --- | --- | --- | --- |
+| None | Ice-Nitrogen | Gas(Uranian)* | None |
+
+*Gas atmosphere template contains an exosphere template.
+
+# Specs
+**From the PDF included in the download:**
+
+|Bulk Params| | Orbital and Rotational Params | |
+| --- | --- | --- | --- |
+| **Classification** | Planet | **Semi-major Axis** | 1,712,000,000 km |
+| **Radius** | 3,600 km sea level, 3601.6 km mean | **Periapsis** | 1,112,800,000 km |
+| **Mass** | 1.90430×10^24 kg | **Apoapsis**| 2,311,200,000 km |
+| **Gravitational Parameter** | 1.27094×10^14 m^3/s^2 | **Orbit eccentricity** | 0.35 |
+| **Mean density** | 9,730 kg/m^3 | **Orbit inclination** | 20° |
+| **Surface gravity** | 1 g ASL | **Longitude of ascending node** | 90° |
+| **Escape velocity** | 8,403 m/s | **Argument of periapsis** | 150° |
+| **Bond Albedo** | 0.3 | **Sidereal orbit period** | 308.15 years |
+| **Solar irradiance** | 0.65 W/m^2 | **Synodic period** | 366.19 days |
+| **Black-body temperature** | 38 K | **Mean orbital velocity** | 2,214 m/s |
+| **Natural satellites** | [Amos](Amos) | **Sidereal rotation period** | 12 hours |
+| | [Enon](Enon) | **Solar day** | 12.0001 hours |
+| | [Prax](Prax) | **Synchronous orbit altitude** | 14,579 km |
+| | | **Sphere of influence** | 20,213,317 km |
+
+| Atmosphere | |
+| --- | --- |
+| **Overall height** | 200 km |
+| **Pressure** | 40 atm sea level, 1 atm @ 40.3 km |
+| **Mean temperature** | 40 K sea level |
+| **Mean molecular weight** | 2.42 g/mol |
+| **Composition** | 80% H2, 20% He |
