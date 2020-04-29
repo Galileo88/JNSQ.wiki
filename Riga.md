@@ -35,6 +35,6 @@
 | --- | --- |
 | **Overall height** | 90 km |
 | **Pressure** | 0.06 atm sea level |
-| **Mean temperature** | 08 K sea level |
+| **Mean temperature** | 80 K sea level |
 | **Mean molecular weight** | 28 g/mol |
 | **Composition** | 100% N2 |
