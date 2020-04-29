@@ -1,0 +1,42 @@
+![Eeloo](https://i.imgur.com/X4MuBy2.png)
+
+## Description
+> Eeloo, the poster-child for ice worlds, is remarkably white and very difficult to look away from once clearly observed. It hosts a significant gravity well and encourages kerbal scientists to believe that a significant portion of the cosmos may consist of ice cream scoops.
+
+## Trivia
+?
+
+# RR
+**Rational Resources Classification:**
+
+| Ocean | Surface | Atmosphere | Exosphere |
+| --- | --- | --- | --- |
+| None | Ice-Methane | Ice-Methane | None | 
+
+# Specs
+**From the PDF included in the download:**
+
+|Bulk Params| | Orbital and Rotational Params | |
+| --- | --- | --- | --- |
+| **Classification** | Dwarf Pplanet | **Semi-major Axis** | 471,171,300 km |
+| **Radius** | 600 km sea level, 602.6 km mean | **Periapsis** | 348,666,762 km |
+| **Mass** | 7.93456×10^21 kg | **Apoapsis**| 593,675,838 km |
+| **Gravitational Parameter** | 5.29559×10^11 m^3/s^2 | **Orbit eccentricity** | 0.26 |
+| **Mean density** | 8,660 kg/m^3 | **Orbit inclination** | 6.15° |
+| **Surface gravity** | 0.15 g ASL | **Longitude of ascending node** | 50° |
+| **Escape velocity** | 1,329 m/s | **Argument of periapsis** | 260° |
+| **Bond Albedo** | 0.6 | **Sidereal orbit period** |  44.491 years |
+| **Solar irradiance** | 8.6 W/m^2 | **Synodic period** | 373.39 days |
+| **Black-body temperature** | 62 K | **Mean orbital velocity** | 4,220 m/s |
+| **Natural satellites** | [Celes](Celes) | **Sidereal rotation period** | 8 hours |
+| | [Tam](Tam) | **Solar day** | 8.0003 hours |
+| | | **Synchronous orbit altitude** | 1,632 km |
+| | | **Sphere of influence** | 621,195 km |
+
+| Atmosphere | |
+| --- | --- |
+| **Overall height** | 80 km |
+| **Pressure** | 0.02 atm sea level |
+| **Mean temperature** | 65 K sea level |
+| **Mean molecular weight** | 28 g/mol |
+| **Composition** | 100% N2 |
