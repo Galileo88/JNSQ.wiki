@@ -13,7 +13,6 @@ Several logical problems exist in the stock system as an effect of setting the f
 ## Celestials
 ![System Map 2D](https://i.imgur.com/4zFPiqq.png)
 
-🔹 Available pages
 * [Asteroids](Asteroids)
 * [Resources](Resources)
 * [Sun](Sun)
@@ -34,9 +33,6 @@ Several logical problems exist in the stock system as an effect of setting the f
   * [Tylo](Tylo)
   * [Bop](Bop)
   * [Pol](Pol)
-
-🔸 Not yet available
-
 * [Lindor](Lindor)
   * [Krel](Krel)
   * [Aden](Aden)
