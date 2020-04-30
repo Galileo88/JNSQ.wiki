@@ -20,13 +20,13 @@
 | --- | --- | --- | --- |
 | **Classification** | Dwarf planet | **Semi-major Axis** | 527,129,000 km |
 | **Radius** | 450 km sea level, 451.3 km mean | **Periapsis** | 474,416,100 km |
-| **Mass** | 2.97546×10^21 kg | **Apoapsis**| 579,841,900 km |
-| **Gravitational Parameter** | 1.98585×10^11 m^3/s^2 | **Orbit eccentricity** | 0.1 |
-| **Mean density** | 7,730 kg/m^3 | **Orbit inclination** | 4° |
+| **Mass** | 2.97546×10<sup>21</sup> kg | **Apoapsis**| 579,841,900 km |
+| **Gravitational Parameter** | 1.98585×10<sup>11</sup> m<sup>3</sup>/s<sup>2</sup> | **Orbit eccentricity** | 0.1 |
+| **Mean density** | 7,730 kg/m<sup>3</sup> | **Orbit inclination** | 4° |
 | **Surface gravity** | 0.1 g ASL | **Longitude of ascending node** | 165° |
 | **Escape velocity** | 939 m/s | **Argument of periapsis** | 175° |
 | **Bond Albedo** | 0.45 | **Sidereal orbit period** | 52.648 years |
-| **Solar irradiance** | 6.9 W/m^2 | **Synodic period** | 372.07 days |
+| **Solar irradiance** | 6.9 W/m<sup>2</sup> | **Synodic period** | 372.07 days |
 | **Black-body temperature** | 64 K | **Mean orbital velocity** | 3,990 m/s |
 | **Natural satellites** | None | **Sidereal rotation period** | 4 hours |
 | | | **Solar day** | 4.0001 hours |
