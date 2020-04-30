@@ -24,7 +24,7 @@ JNSQ Eve is more challenging than GPP's Tellumo.
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
 | **Classification** | Planet, Terestrial | **Semi-major Axis** | 27,131,000 km |
-| **Radius** | 2,050 km sea level, 2,052 km mean | **Perihelion** | 26,859,690 km |
+| **Radius** | 2,050 km sea level, 2,052.0 km mean | **Perihelion** | 26,859,690 km |
 | **Mass** | 8.64500×10<sup>23</sup> kg | **Aphelion**| 27,402,310 km | 
 | **Gravitational Parameter** | 5.76974×10<sup>13</sup> m<sup>3</sup>/s<sup>2</sup> | **Orbit eccentricity** | 0.01 |
 | **Mean density** | 23,890 kg/m<sup>3</sup> | **Orbit inclination** | 2.1° |
