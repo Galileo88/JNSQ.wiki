@@ -18,13 +18,13 @@
 | --- | --- | --- | --- |
 | **Classification** | Moon ([Lindor](Lindor)) | **Semi-major Axis** | 187,500 km |
 | **Radius** | 670 km sea level, 670.9 km mean | **Periapsis** | 182,813 km |
-| **Mass** | 9.89396×10^21 kg | **Apoapsis**| 192,188 km |
-| **Gravitational Parameter** | 6.60331×10^11 m^3/s^2 | **Orbit eccentricity** | 0.025 |
-| **Mean density** | 7,820 kg/m^3 | **Orbit inclination** | 0.75° |
+| **Mass** | 9.89396×10<sup>21</sup> kg | **Apoapsis**| 192,188 km |
+| **Gravitational Parameter** | 6.60331×10<sup>11</sup> m<sup>3</sup>/s<sup>2</sup> | **Orbit eccentricity** | 0.025 |
+| **Mean density** | 7,820 kg/m<sup>3</sup> | **Orbit inclination** | 0.75° |
 | **Surface gravity** | 0.15 g ASL | **Longitude of ascending node** | 150° |
 | **Escape velocity** | 1,404 m/s | **Argument of periapsis** | 60° |
 | **Bond Albedo** | 0.3 | **Sidereal orbit period** | 15.374 days |
-| **Solar irradiance** | 14.8 W/m^2 | **Synodic period** | 15.396 days |
+| **Solar irradiance** | 14.8 W/m<sup>2</sup> | **Synodic period** | 15.396 days |
 | **Black-body temperature** | 82 K | **Mean orbital velocity** | 1,774 m/s |
 | | | **Sidereal rotation period** | 15.374 days |
 | | | **Solar day** | 15.396 days | | |
@@ -37,4 +37,4 @@
 | **Pressure** | 1.5 atm sea level |
 | **Mean temperature** | 91 K sea level |
 | **Mean molecular weight** | 27.5 g/mol |
-| **Composition** | 96% N2, 4% CH4 |
+| **Composition** | 96% N<sub>2</sub>, 4% CH<sub>4</sub> |
