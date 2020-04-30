@@ -18,7 +18,7 @@
 
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
-| **Classification** | Dwarf Pplanet | **Semi-major Axis** | 471,171,300 km |
+| **Classification** | Dwarf planet | **Semi-major Axis** | 471,171,300 km |
 | **Radius** | 600 km sea level, 602.6 km mean | **Periapsis** | 348,666,762 km |
 | **Mass** | 7.93456×10^21 kg | **Apoapsis**| 593,675,838 km |
 | **Gravitational Parameter** | 5.29559×10^11 m^3/s^2 | **Orbit eccentricity** | 0.26 |
