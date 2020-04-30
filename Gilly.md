@@ -25,7 +25,7 @@ Gilly remains as easy as ever, if you discount its greater size and lessened Ore
 | **Mean density** | 6,580 kg/m<sup>3</sup> | **Orbit inclination** | 12.0° |
 | **Surface gravity** | 0.0075 g ASL | **Longitude of ascending node** | 80° |
 | **Escape velocity** | 66 m/s | **Argument of periapsis** | 10°  |
-| **Bond Albedo** | 0.1 | **Sidereal orbit period** | 15.517 days |
+| **Bond Albedo** | 0.25 | **Sidereal orbit period** | 15.517 days |
 | **Solar irradiance** | 2,602 W/m<sup>2</sup> | **Synodic period** | 16.669 days |
 | **Black-body temperature** | 305 K | **Mean orbital velocity** | 815 m/s |
 | | | **Sidereal rotation period** | 15.517 days |
