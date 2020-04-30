@@ -23,12 +23,12 @@ The Sun now possesses 9 biomes. Their purpose is not for opportunities for scien
 | **Classification** | Star, yellow dwarf | **Sidereal rotation period** | 25 days |
 | **Spectral class** | G2V | **Synchronous orbit altitude** | 6,106,178 km |
 | **Radius** | 175,750 km | **Sphere of influence** | infinity |
-| **Mass** | 1.25719×10^29 kg | | |
-| **Gravitational Parameter** | 8.39056×10^18 m^3/s^2 |   |
-| **Mean density** | 5,530 kg/m^3 | | |
+| **Mass** | 1.25719×10<sup>29</sup> kg | | |
+| **Gravitational Parameter** | 8.39056×10<sup>18</sup> m<sup>3</sup>/s<sup>2</sup> |   |
+| **Mean density** | 5,530 kg/m<sup>3</sup> | | |
 | **Surface gravity** | 27.7 g | | |
 | **Escape velocity** | 309,003 m/s | | |
-| **Luminosty** | 2.40661×10^25 W | | |
+| **Luminosty** | 2.40661×10<sup>25</sup> W | | |
 | **Absolute magnitude** | +4.7 | | |
 | **Surface temperature** | 5,750 K | | |
 
@@ -38,4 +38,4 @@ The Sun now possesses 9 biomes. Their purpose is not for opportunities for scien
 | **Pressure** | 0.1 atm sea level |
 | **Temperature range** | 4,175 ~ 7,200 K |
 | **Mean molecular weight** | 1.25 g/mol |
-| **Composition** | 92% H2, 8% He |
+| **Composition** | 92% H, 8% He |
