@@ -20,13 +20,13 @@ In a stable universe, this moon cannot keep its reputation as a gravity bully, a
 | --- | --- | --- | --- |
 | **Classification** | Moon ([Jool](Jool)) | **Semi-major Axis** | 292,950 km |
 | **Radius** | 900 km sea level, 903 km mean | **Periapsis** | 290,021 km |
-| **Mass** | 3.80859×10^22 kg | **Apoapsis**| 295,880 km | 
-| **Gravitational Parameter** | 2.54188×10^12 m^3/s^2 | **Orbit eccentricity** | 0.01 |
-| **Mean density** | 12,350 kg/m^3 | **Orbit inclination** | 0.1° |
+| **Mass** | 3.80859×10<sup>22</sup> kg | **Apoapsis**| 295,880 km | 
+| **Gravitational Parameter** | 2.54188×10<sup>12</sup> m<sup>3</sup>/s<sup>2</sup> | **Orbit eccentricity** | 0.01 |
+| **Mean density** | 12,350 kg/m<sup>3</sup> | **Orbit inclination** | 0.1° |
 | **Surface gravity** | 0.32 g ASL | **Longitude of ascending node** | 150° |
 | **Escape velocity** | 2,377 m/s | **Argument of periapsis** | 285°  |
 | **Bond Albedo** | 0.35 | **Sidereal orbit period** | 16.311 days |
-| **Solar irradiance** | 53.2 W/m^2 | **Synodic period** | 16.375 days |
+| **Solar irradiance** | 53.2 W/m<sup>2</sup> | **Synodic period** | 16.375 days |
 | **Black-body temperature** | 111 K | **Mean orbital velocity** | 2,612 m/s |
 | | | **Sidereal rotation period** | 16.311 days |
 | | | **Solar day** | 16.375 days |
@@ -39,4 +39,4 @@ In a stable universe, this moon cannot keep its reputation as a gravity bully, a
 | **Pressure** | 0.2 atm sea level |
 | **Mean temperature** | 125 K sea level |
 | **Mean molecular weight** | 28 g/mol |
-| **Composition** | 100% N2 |
+| **Composition** | 100% N<sub>2</sub> |
