@@ -22,13 +22,13 @@
 | --- | --- | --- | --- |
 | **Classification** | Planet | **Semi-major Axis** | 1,712,000,000 km |
 | **Radius** | 3,600 km sea level, 3601.6 km mean | **Periapsis** | 1,112,800,000 km |
-| **Mass** | 1.90430×10^24 kg | **Apoapsis**| 2,311,200,000 km |
-| **Gravitational Parameter** | 1.27094×10^14 m^3/s^2 | **Orbit eccentricity** | 0.35 |
-| **Mean density** | 9,730 kg/m^3 | **Orbit inclination** | 20° |
+| **Mass** | 1.90430×10<sup>24</sup> kg | **Apoapsis**| 2,311,200,000 km |
+| **Gravitational Parameter** | 1.27094×10<sup>14</sup> m<sup>3</sup>/s<sup>2</sup> | **Orbit eccentricity** | 0.35 |
+| **Mean density** | 9,730 kg/m<sup>3</sup> | **Orbit inclination** | 20° |
 | **Surface gravity** | 1 g ASL | **Longitude of ascending node** | 90° |
 | **Escape velocity** | 8,403 m/s | **Argument of periapsis** | 150° |
 | **Bond Albedo** | 0.3 | **Sidereal orbit period** | 308.15 years |
-| **Solar irradiance** | 0.65 W/m^2 | **Synodic period** | 366.19 days |
+| **Solar irradiance** | 0.65 W/m<sup>2</sup> | **Synodic period** | 366.19 days |
 | **Black-body temperature** | 38 K | **Mean orbital velocity** | 2,214 m/s |
 | **Natural satellites** | [Amos](Amos) | **Sidereal rotation period** | 12 hours |
 | | [Enon](Enon) | **Solar day** | 12.0001 hours |
@@ -41,4 +41,4 @@
 | **Pressure** | 40 atm sea level, 1 atm @ 40.3 km |
 | **Mean temperature** | 40 K sea level |
 | **Mean molecular weight** | 2.42 g/mol |
-| **Composition** | 80% H2, 20% He |
+| **Composition** | 80% H<sub>2</sub>, 20% He |
