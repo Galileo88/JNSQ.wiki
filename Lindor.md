@@ -18,7 +18,7 @@
 **From the PDF included in the download:**
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
-| **Classification** | Planet, gas giant | **Semi-major Axis** | 359,571,000 km |
+| **Classification** | Planet, ice giant | **Semi-major Axis** | 359,571,000 km |
 | **Radius** | 8,000 km sea level | **Periapsis** | 348,783,870 km |
 | **Mass** | 8.83969×10<sup>24</sup> kg | **Apoapsis**| 370,358,130 km |
 | **Gravitational Parameter** | 5.89968×10<sup>14</sup> m<sup>3</sup>/s<sup>2</sup> | **Orbit eccentricity** | 0.03 |
