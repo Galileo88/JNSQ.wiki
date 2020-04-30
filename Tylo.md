@@ -19,7 +19,7 @@ In a stable universe, this moon cannot keep its reputation as a gravity bully, a
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
 | **Classification** | Moon ([Jool](Jool)) | **Semi-major Axis** | 292,950 km |
-| **Radius** | 900 km sea level, 903 km mean | **Periapsis** | 290,021 km |
+| **Radius** | 900 km sea level, 903.0 km mean | **Periapsis** | 290,021 km |
 | **Mass** | 3.80859×10<sup>22</sup> kg | **Apoapsis**| 295,880 km | 
 | **Gravitational Parameter** | 2.54188×10<sup>12</sup> m<sup>3</sup>/s<sup>2</sup> | **Orbit eccentricity** | 0.01 |
 | **Mean density** | 12,350 kg/m<sup>3</sup> | **Orbit inclination** | 0.1° |
