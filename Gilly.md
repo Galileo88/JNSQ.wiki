@@ -22,7 +22,7 @@ Gilly remains as easy as ever, if you discount its greater size and lessened Ore
 | **Radius** | 30 km sea level, 33.0 km mean | **Periapsis** | 39,114 km |
 | **Mass** |  9.91820×10<sup>17</sup> kg | **Apoapsis**| 134,726 km | 
 | **Gravitational Parameter** |  6.61949×10<sup>7</sup> m<sup>3</sup>/s<sup>2</sup> | **Orbit eccentricity** | 0.55 |
-| **Mean density** | 6,580 kg/m<sup>3</sup> | **Orbit inclination** | 12.0° |
+| **Mean density** | 6,580 kg/m<sup>3</sup> | **Orbit inclination** | 12° |
 | **Surface gravity** | 0.0075 g ASL | **Longitude of ascending node** | 80° |
 | **Escape velocity** | 66 m/s | **Argument of periapsis** | 10°  |
 | **Bond Albedo** | 0.25 | **Sidereal orbit period** | 15.517 days |
