@@ -29,6 +29,6 @@
 | **Solar irradiance** | 14.8 W/m<sup>2</sup> | **Synodic period** | 6.6447 days |
 | **Black-body temperature** | 79 K | **Mean orbital velocity** | 2,347 m/s |
 | | | **Sidereal rotation period** | 6.6406 days |
-| | | **Solar day** | 6.447 days |
+| | | **Solar day** | 6.6447 days |
 | | | **Synchronous orbit altitude** | N/A |
 | | | **Sphere of influence** | 2,741 km |
