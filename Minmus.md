@@ -20,13 +20,13 @@ Like a spotted dog, Minmus contains a number of biomes (in the green) and a numb
 | --- | --- | --- | --- |
 | **Classification** | Moon ([Kerbin](Kerbin)) | **Semi-major Axis** | 146,970 km |
 | **Radius** | 160 km sea level, 160.3 km mean | **Periapsis** | 142,561 km |
-| **Mass** | 1.88079×10^20 kg | **Apoapsis**| 151,379 km | 
-| **Gravitational Parameter** |   1.22525×10^10 m^3/s^2 | **Orbit eccentricity** | 0.03 |
-| **Mean density** | 10,910 kg/m^3 | **Orbit inclination** | 6° |
+| **Mass** | 1.88079×10<sup>20</sup> kg | **Apoapsis**| 151,379 km | 
+| **Gravitational Parameter** |   1.22525×10<sup>10</sup> m<sup>3</sup>/s<sup>2</sup> | **Orbit eccentricity** | 0.03 |
+| **Mean density** | 10,910 kg/m<sup>3</sup> | **Orbit inclination** | 6° |
 | **Surface gravity** | 0.05 g ASL | **Longitude of ascending node** | 75° |
 | **Escape velocity** | 396 m/s | **Argument of periapsis** | 315°  |
 | **Bond Albedo** | 0.2 | **Sidereal orbit period** | 51.720 days |
-| **Solar irradiance** | 1,360 W/m^2 | **Synodic period** | 60.259 days |
+| **Solar irradiance** | 1,360 W/m<sup>2</sup> | **Synodic period** | 60.259 days |
 | **Black-body temperature** | 263 K | **Mean orbital velocity** | 413 m/s |
 | | | **Sidereal rotation period** | 9 hours |
 | | | **Solar day** | 9.0185 hours |
