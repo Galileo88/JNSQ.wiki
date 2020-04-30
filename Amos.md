@@ -18,13 +18,13 @@
 | --- | --- | --- | --- |
 | **Classification** | Moon ([Nara](Nara)) | **Semi-major Axis** | 55,880 km |
 | **Radius** | 320 km sea level, 321.2 km mean | **Periapsis** | 55,321 km |
-| **Mass** | 9.02777×10^20 kg | **Apoapsis**| 56,439 km |
-| **Gravitational Parameter** | 6.02521×10^10 m^3/s^2 | **Orbit eccentricity** | 0.01 |
-| **Mean density** | 6,500 kg/m^3 | **Orbit inclination** | 0.5° |
+| **Mass** | 9.02777×10<sup>20</sup> kg | **Apoapsis**| 56,439 km |
+| **Gravitational Parameter** | 6.02521×10<sup>10</sup> m<sup>3</sup>/s<sup>2</sup> | **Orbit eccentricity** | 0.01 |
+| **Mean density** | 6,500 kg/m<sup>3</sup> | **Orbit inclination** | 0.5° |
 | **Surface gravity** | 0.06 g ASL | **Longitude of ascending node** | 180° |
 | **Escape velocity** | 614 m/s | **Argument of periapsis** | 345° |
 | **Bond Albedo** | 0.25 | **Sidereal orbit period** | 5.3891 days |
-| **Solar irradiance** | 0.65 W/m^2 | **Synodic period** | 5.3894 days |
+| **Solar irradiance** | 0.65 W/m<sup>2</sup> | **Synodic period** | 5.3894 days |
 | **Black-body temperature** | 38 K | **Mean orbital velocity** | 1,508 m/s |
 | | | **Sidereal rotation period** | 5.3891 days |
 | | | **Solar day** | 5.3894 days | | |
