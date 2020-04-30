@@ -25,7 +25,7 @@ Kerbin possesses "7 seas" permissive to circumnavigation challenges. It also car
 | **Mass** | 3.76157×10<sup>23</sup> kg | **Aphelion**| 38,276,161 km | 
 | **Gravitational Parameter** | 2.51050×10<sup>13</sup> m<sup>3</sup>/s<sup>2</sup> | **Orbit eccentricity** | 0.02 |
 | **Mean density** | 21,910 kg/m<sup>3</sup> | **Orbit inclination** | 0° |
-| **Surface gravity** | 1.0 g ASL | **Longitude of ascending node** | 0° |
+| **Surface gravity** | 1 g ASL (9.80665 m/s<sup>2</sup>) | **Longitude of ascending node** | 0° |
 | **Escape velocity** | 5,602 m/s | **Argument of periapsis** | 0° |
 | **Bond Albedo** | 0.3 | **Sidereal orbit period** | 365 days (1 year) |
 | **Solar irradiance** | 1,360 W/m<sup>2</sup> | **Mean orbital velocity** | 14,953 m/s |
