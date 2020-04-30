@@ -20,13 +20,13 @@ Eeloo stands among the celestials with the most interesting topology around, wit
 | --- | --- | --- | --- |
 | **Classification** | Dwarf planet | **Semi-major Axis** | 471,171,300 km |
 | **Radius** | 600 km sea level, 602.6 km mean | **Periapsis** | 348,666,762 km |
-| **Mass** | 7.93456×10^21 kg | **Apoapsis**| 593,675,838 km |
-| **Gravitational Parameter** | 5.29559×10^11 m^3/s^2 | **Orbit eccentricity** | 0.26 |
-| **Mean density** | 8,660 kg/m^3 | **Orbit inclination** | 6.15° |
+| **Mass** | 7.93456×10<sup>21</sup> kg | **Apoapsis**| 593,675,838 km |
+| **Gravitational Parameter** | 5.29559×10<sup>11</sup> m<sup>3</sup>/s<sup>2</sup> | **Orbit eccentricity** | 0.26 |
+| **Mean density** | 8,660 kg/m<sup>3</sup> | **Orbit inclination** | 6.15° |
 | **Surface gravity** | 0.15 g ASL | **Longitude of ascending node** | 50° |
 | **Escape velocity** | 1,329 m/s | **Argument of periapsis** | 260° |
 | **Bond Albedo** | 0.6 | **Sidereal orbit period** |  44.491 years |
-| **Solar irradiance** | 8.6 W/m^2 | **Synodic period** | 373.39 days |
+| **Solar irradiance** | 8.6 W/m<sup>2</sup> | **Synodic period** | 373.39 days |
 | **Black-body temperature** | 62 K | **Mean orbital velocity** | 4,220 m/s |
 | **Natural satellites** | [Celes](Celes) | **Sidereal rotation period** | 8 hours |
 | | [Tam](Tam) | **Solar day** | 8.0003 hours |
@@ -39,4 +39,4 @@ Eeloo stands among the celestials with the most interesting topology around, wit
 | **Pressure** | 0.02 atm sea level |
 | **Mean temperature** | 65 K sea level |
 | **Mean molecular weight** | 28 g/mol |
-| **Composition** | 100% N2 |
+| **Composition** | 100% N<sub>2</sub> |
