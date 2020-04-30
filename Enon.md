@@ -17,7 +17,7 @@
 |Bulk Params| | Orbital and Rotational Params | |
 | --- | --- | --- | --- |
 | **Classification** | Moon ([Nara](Nara)) | **Semi-major Axis** | 125,980 km |
-| **Radius** | 700 km sea level, 702 km mean | **Periapsis** | 124,090 km |
+| **Radius** | 700 km sea level, 702.0 km mean | **Periapsis** | 124,090 km |
 | **Mass** | 1.07998×10<sup>22</sup> kg | **Apoapsis**| 127,870 km |
 | **Gravitational Parameter** | 7.20789×10<sup>11</sup> m<sup>3</sup>/s<sup>2</sup> | **Orbit eccentricity** | 0.015 |
 | **Mean density** | 7,450 kg/m<sup>3</sup> | **Orbit inclination** | 0.2° |
