@@ -24,9 +24,9 @@
 | **Surface gravity** | 0.04 g ASL | **Longitude of ascending node** | 100° |
 | **Escape velocity** | 396 m/s | **Argument of periapsis** | 270° |
 | **Bond Albedo** | 0.45 | **Sidereal orbit period** | 35.841 days |
-| **Solar irradiance** | 8.6 W/m<sup>2</sup> | **Synodic period** | 35.92 days |
+| **Solar irradiance** | 8.6 W/m<sup>2</sup> | **Synodic period** | 35.920 days |
 | **Black-body temperature** | 68 K | **Mean orbital velocity** | 129 m/s |
 | | | **Sidereal rotation period** | 35.841 days |
-| | | **Solar day** | 35.92 days | | |
+| | | **Solar day** | 35.920 days | | |
 | | | **Synchronous orbit altitude** | N/A |
 | | | **Sphere of influence** | 7,782 km |
