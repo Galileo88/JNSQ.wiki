@@ -31,7 +31,7 @@ Kerbin possesses "7 seas" permissive to circumnavigation challenges. It also car
 | **Solar irradiance** | 1,360 W/m<sup>2</sup> | **Mean orbital velocity** | 14,953 m/s |
 | **Black-body temperature** | 254.5 K | **Sidereal rotation period** | 11.967 hours |
 | **Natural satellites** | [Mun](Mun) | **Solar day** | 12 hours (1 day) |
-| | [Minmus](Minmus) | **Synchronous orbit altitude** | 8,968,110 km |
+| | [Minmus](Minmus) | **Synchronous orbit altitude** | 8,968,110 m |
 | | | **Sphere of influence** | 231,588 km |
 
 | Atmosphere | |
