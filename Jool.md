@@ -22,13 +22,13 @@
 | --- | --- | --- | --- |
 | **Classification** | Planet, gas giant | **Semi-major Axis** | 189,765,000 km |
 | **Radius** | 14,000 km sea level | **Perihelion** | 180,276,750 km |
-| **Mass** | 2.99515×10^25 kg | **Aphelion**| 199,253,250 km | 
-| **Gravitational Parameter** | 1.99899×10^15 m^3/s^2 | **Orbit eccentricity** | 0.05 |
-| **Mean density** | 2,610 kg/m^3 | **Orbit inclination** | 1.304° |
+| **Mass** | 2.99515×10<sup>25</sup> kg | **Aphelion**| 199,253,250 km | 
+| **Gravitational Parameter** | 1.99899×10<sup>15</sup> m<sup>3</sup>/s<sup>2</sup> | **Orbit eccentricity** | 0.05 |
+| **Mean density** | 2,610 kg/m<sup>3</sup> | **Orbit inclination** | 1.304° |
 | **Surface gravity** | 1.04 g ASL | **Longitude of ascending node** | 52° |
 | **Escape velocity** | 16,899 m/s | **Argument of periapsis** | 30°  |
 | **Bond Albedo** | 0.35 | **Sidereal orbit period** | 11.372 years |
-| **Solar irradiance** | 53.2 W/m^2 | **Synodic period** | 400.19 days |
+| **Solar irradiance** | 53.2 W/m<sup>2</sup> | **Synodic period** | 400.19 days |
 | **Black-body temperature** | 111 K | **Mean orbital velocity** | 6,649 m/s |
 | **Natural satellites** | [Laythe](Laythe) | **Sidereal rotation period** | 5.5 hours |
 | | [Vall](Vall) | **Solar day** | 5.5006 hours |
@@ -42,4 +42,4 @@
 | **Pressure** | 100 atm sea level, 1 atm @ 161 km |
 | **Mean temperature** | 600 K sea level, 145 K @ 161 km |
 | **Mean molecular weight** | 2.22 g/mol |
-| **Composition** | 90% H2, 10% He |
+| **Composition** | 90% H<sub>2</sub>, 10% He |
