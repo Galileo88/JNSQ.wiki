@@ -38,4 +38,4 @@ The Sun now possesses 9 biomes. Their purpose is not for opportunities for scien
 | **Pressure** | 0.1 atm sea level |
 | **Temperature range** | 4,175 ~ 7,200 K |
 | **Mean molecular weight** | 1.25 g/mol |
-| **Composition** | 92% H2, 8% He |
+| **Composition** | 92% H, 8% He |
