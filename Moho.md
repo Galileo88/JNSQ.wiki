@@ -20,13 +20,13 @@ Moho's shares the following with the real planet Mercury: Orbital period, Rotati
 | --- | --- | --- | --- |
 | **Classification** | Planet, Terestrial | **Semi-major Axis** | 14,522,400 km |
 | **Radius** | 650 km sea level, 652.3 km mean | **Perihelion** | 11,617,920 km |
-| **Mass** | 1.8003×10^22 kg | **Aphelion**| 17,426,880 km | 
-| **Gravitational Parameter** | 1.2015×10^12 m^3/s^2 | **Orbit eccentricity** | 0.2 |
-| **Mean density** | 15,480 kg/m^3 | **Orbit inclination** | 7.0° |
+| **Mass** | 1.8003×10<sup>22</sup> kg | **Aphelion**| 17,426,880 km | 
+| **Gravitational Parameter** | 1.2015×10<sup>12</sup> m<sup>3</sup>/s<sup>2</sup> | **Orbit eccentricity** | 0.2 |
+| **Mean density** | 15,480 kg/m<sup>3</sup> | **Orbit inclination** | 7.0° |
 | **Surface gravity** | 0.29 g ASL | **Longitude of ascending node** | 70° |
 | **Escape velocity** | 1,923 m/s | **Argument of periapsis** | 15°  |
 | **Bond Albedo** | 0.1 | **Sidereal orbit period** | 87.874 days |
-| **Solar irradiance** | 9,081 W/m^2 | **Synodic period** | 115.74 days |
+| **Solar irradiance** | 9,081 W/m<sup>2</sup> | **Synodic period** | 115.74 days |
 | **Black-body temperature** | 436 K | **Mean orbital velocity** | 24,037 m/s |
 | **Natural satellites** | None | **Sidereal rotation period** | 58.582 days |
 | | | **Solar day** | 175.75 days |
