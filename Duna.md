@@ -37,7 +37,7 @@ Duna is one of the biggest examples of why you should forget what you know about
 
 | Atmosphere | |
 | --- | --- |
-| **Overall height** | 70,000 m |
+| **Overall height** | 70 km |
 | **Pressure** | 0.04 atm sea level |
 | **Mean temperature** | 230 K sea level |
 | **Mean molecular weight** | 42.4 g/mol |
