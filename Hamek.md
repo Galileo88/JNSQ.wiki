@@ -4,7 +4,7 @@
 > This wonderfully mis-colored world dances and sways in and out of the depths of Kuiper Kerman's Belt. At this level of distance, expectation is high that only ice planets can exist here, so Hamek's redness is currently beyond all reason.
 
 ## Trivia
-With no moons to keep it company, this far flung planet is the most isolated and lonely in the entire solar system.  But one kerbal astronomer, apparently with far too much time on his hands, has computed that Eeloo passes by for visits of less than 60 million kilometers at repeating intervals of 1403 and 1756 years.  How do they figure out this stuff?  The next of these close encounters happens in the year 95.
+With no moons to keep it company, this far flung planet is the most isolated and lonely in the entire solar system.  But one kerbal astronomer, apparently with far too much time on his hands, has computed that Eeloo passes by for occasional visits of less than 60 million kilometers at repeating intervals of 1403 and 1756 years.  How do they figure out this stuff?  The next of these close encounters happens in the year 95.
 
 # RR
 **Rational Resources Classification:**
