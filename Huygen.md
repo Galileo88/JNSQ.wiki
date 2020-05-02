@@ -4,7 +4,7 @@
 > With thick, hazy atmosphere and distinct amber sheen, Huygen has kept astronomers thinking hard, and somewhat scared, for the annoyingly short time scale by which they've been aware of it. Whether this moon is as hostile as Eve or deceptively quite approachable waits to be confirmed.
 
 ## Trivia
-?
+Huygen is JNSQ's "Titan" analog, named after Titan's real life discoverer, Christiaan Huygens.  It should come as no surprise that Huygen is home to ample reservoirs of methane just waiting for extraction.
 
 # RR
 **Rational Resources Classification:**
