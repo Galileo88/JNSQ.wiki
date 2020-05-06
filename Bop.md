@@ -4,7 +4,7 @@
 > Bop is brown. Bop is round. Bop is the sound that was heard all around...when the scientist male who gave its name, prior suggested something very lame.
 
 ## Trivia
-?
+Bop orbits Jool in an unusual but stable orbit, provided we don't use n-body physics. When subjected to real world physics, Bop is ejected from its orbit, left to wander interplanetary space alone. For users of the mod Principia, Bop reverses direction and orbits retrograde.
 
 # RR
 **Rational Resources Classification:**
