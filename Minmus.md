@@ -6,6 +6,8 @@
 ## Trivia
 Like a spotted dog, Minmus contains a number of biomes (in the green) and a number of brown variants of these. It still has many flats, though they are not called flats. Its particular composition of solid N<sub>2</sub> and O<sub>2</sub>, for an inner system body highly suggests that it's indeed somehow a captured ice world. It retains its mass, gravity and inclination from stock.
 
+When using the n-body physics of the mod Principia, the orbit of Minmus becomes highly unstable. This problem is resolved for Principia users by moving Minmus' orbit inside that of Mun.
+
 # RR
 **Rational Resources Classification:**
 
