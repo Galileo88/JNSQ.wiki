@@ -1,5 +1,11 @@
 This is not a full "recommendation" of mods to use with JNSQ. Virtually all of the listed utility mods are recommended, however. This page exists mainly to draw attention to them for players who ask "What mods should I add for a true JNSQ experience?"
-> ⚠️ No planet packs are listed as none exist yet that are designed to fit with JNSQ in size or in art style. **Do not** install Outer Planets Mod as its orbits will grossly overlap within the orbits of Dres and Hamek.
+
+## Planet Mods
+(If you're feeling brave...)
+> ⚠️ **Do not** install Outer Planets Mod as its orbits will grossly overlap within the orbits of Dres and Hamek. No other planet mods are known to match in art style or scale with JNSQ and so are not recommended. 
+
+* **Grannus Expansion Pack** originally made for Galileo's Planet Pack, now natively up-sizes itself to 2.7x when installed with JNSQ.
+
 
 ## Utilities (Recommended)
 * **Antenna Helper** adequately and easily shows the power and ranges of combined antenna in VAB, flight and the Tracking Station.
@@ -12,6 +18,7 @@ This is not a full "recommendation" of mods to use with JNSQ. Virtually all of t
 * **Rational Resources** bundled with JNSQ, is the core of the ISRU challenge experience. It also makes resources readily available for life support mods.
 * **ResearchBodies** enables/forces you to progressively discover and unlock worlds before being able to simply view them in the Tracking Station or Map View.
 * **Strategia** for an enhanced career experience.
+* **Transfer Window Planner** is a highly detailed mod that does what it says on the tin. It's more reliable than Kerbal Alarm Clock (KAC)'s own alarms, and it creates alarms for KAC.
 * **Waypoint Manager** to bookmark the places you want to go to.
 
 #### @ DMagic
@@ -71,6 +78,5 @@ This is not a full "recommendation" of mods to use with JNSQ. Virtually all of t
 * **Distant Object Enhancements** enables the other planets and distant vessels (up to maybe 100km) to show as distinctly colored stars or flickers in the sky. It also allows adjustment of the skybox brightness.
 * **Environmental Visual Enhancements** (EVE, all caps) is the plugin/function mod that enables all cloud pack/asset mods such as Stock Visual Enhancements, Astronomer's Visual Pack, Spectra, SciFi Visual Enhancements. 
   * ⚠️ Do not install any of these or any other ones not listed because JNSQ changes the stock planets enough that they will no longer fit in any way, and because JNSQ carries its own cloud pack.
-  * **Ad-Astra** made by @ Gth is an exception to this rule. It is designed to add onto JNSQ's built-in setup.
 * **Planetshine** produces the effect of celestial bodies to cast/reflect light with their average surface color onto low orbiting vessels.
 * **scatterer** enables the atmospheric haze and glow effects, custom sunflares and realistic looking oceans.
