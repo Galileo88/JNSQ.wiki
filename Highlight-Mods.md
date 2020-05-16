@@ -4,7 +4,7 @@ This is not a full "recommendation" of mods to use with JNSQ. Virtually all of t
 (If you're feeling brave...)
 > ⚠️ **Do not** install Outer Planets Mod as its orbits will grossly overlap within the orbits of Dres and Hamek. No other planet mods are known to match in art style or scale with JNSQ and so none are recommended. 
 
-* **Grannus Expansion Pack** originally made for Galileo's Planet Pack, now responds to JNSQ and up-sizes to 2.7x and gets a red version of JNSQ's sunflare.
+* **Grannus Expansion Pack** originally made for Galileo's Planet Pack, now responds to JNSQ and up-sizes to 2.5x and gets a red version of JNSQ's sunflare.
 
 
 ## Utilities (Recommended)
