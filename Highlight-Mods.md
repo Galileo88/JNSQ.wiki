@@ -31,20 +31,20 @@ This is not a full "recommendation" of mods to use with JNSQ. Virtually all of t
 * **MechJeb** is the Swiss Army knife of autopilot. It can do everything except protect the other crew's snacks rations from the flesh Jeb, and it's known to waste your RCS fuel.
 
 ## Recommended Parts
-* **Eve Optimized Engines** provides clones of some stock engines, tuned explicitly for Eve Ascent Vehicles and ascent vehicles in general where any planet's sea level atmosphere pressure is 10. (Stock Eve measures 5atm.)
+* **Eve Optimized Engines** provides performance stats switching for some stock LFO engines, tuned explicitly for Eve Ascent Vehicles and ascent vehicles in general where any planet's sea level atmosphere pressure reaches 10. (Stock Eve measures 5 atm but JNSQ's Eve measures 10 atm.)
 * **JX2 Antenna** so when you need to spam stock RA-100s, spam no more.
 * **Restock + RestockPlus** are to the stock parts as JNSQ is to the stock planets.
 
 ## Other Popular Parts
 * **Airplane Plus** is the premier commercial airline plane parts mod. For players who love planes but may never plan to leave Kerbin.
 * **Bluedog Design Bureau** for the best (and nearly all) of American rockets.
-* **Extraplanetary Launchpads or Global Construction** enables your off-world bases or stations to use crew, consume resources and spawn craft.
+* **Extraplanetary Launchpads or Global Construction** enables your off-world bases or stations to use crew, consume resources and spawn craft in-flight.
 * **Kerbal Planetary Base Systems** for an amazing stockalike base parts collection.
   * **Feline Utility Rover** is a feature rich, modular rover system from the maker of KPBS. 
 * **Mk2 + Mk3 Stockalike Expansion** for stockalike plane parts you didn't know you needed!
 * **Modular Launch Pads** is the single huge mod that meets all your custom launch pad/stand needs.
 * **OPT Spaceplane + OPT Reconfig** for futuristic yet stockalike extra large plane parts.
-* **OPT Legacy** for more OPT parts. Not required but exists and provides more options for plane bodies, and for engines and power generation.
+* **OPT Legacy** for more OPT parts. Not required but exists and provides more options for plane bodies, and for exotic spaceplane engines and power generation.
 * **Tantares** for the best of Russian rockets.
 * **Tundra Exploration** for the best of SpaceX.
 * **Universal Storage 2** provides a wedge and rack system which is truly universal. Between its modularity and feature richness, its play-ability virtually knows no limit, and there are wonderful animations at every turn. Many of its parts may not appear unless a life support mod (namely TAC) is installed.
@@ -62,11 +62,12 @@ This is not a full "recommendation" of mods to use with JNSQ. Virtually all of t
 #### @ DMagic
 * **DMagic Orbital Science (DMOS)** provides an expansive array of animating science parts to stuff into probes and landers.
 #### @ Nertea
+* **Heat Control** brings better [heat control] options for major heat producers like torch engines and nuclear reactors.
 * **Near Future:**
   * **Aeronautics** is an expansive pack of intakes and engines for spaceplanes and other aircraft for atmospheres with and without Oxygen. It includes a form of that "nuclear RAPIER" or "nuclear aerospike" that several players ask for.
   * **Construction** if you like trusses and girders.
-  * **Electric + Solar** for power source options.
-  * **Launch Vehicles** for Restockalike heavy lifters.
+  * **Electric + Solar** for power source options. Lots of nuclear reactors and lots of solar panels, respectively.
+  * **Launch Vehicles** for Restockalike heavy and heavier lifters.
   * **Propulsion** for ion probe engine needs.
   * **Spacecraft** for more MonoProp engines and big command pods.
 * **Stockalike Station Parts Expansion Redux (SSPXr)** for the best and most feature filled station parts around.
