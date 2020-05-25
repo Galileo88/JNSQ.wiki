@@ -11,6 +11,7 @@ This is not a full "recommendation" of mods to use with JNSQ. Virtually all of t
 * **Antenna Helper** adequately and easily shows the power and ranges of combined antenna in VAB, flight and the Tracking Station.
 * **Better SRBs** makes all SRBs better. It gives them all much needed gimbal and a thrust curve. As it should be.
 * **Community Resource Pack** because JNSQ and the various highly featured rocket mods urge you to do things with more and better resources than just Ore and just LFO.
+* **Contract Reward Modifier** for fine tuning of of your earnings and penalties in career mode, and restriction of the numbers of each kind of contract offered at a time.
 * **FinalFrontier** for your kerbals to get ribbons/medals when they meet milestones.
 * **Kerbal Alarm Clock** allows for timing and running multiple missions in one playthrough. This is one of those mods that KSP is virtually unplayable without.
 * **Kerbal Engineer Redux**... Obviously.
